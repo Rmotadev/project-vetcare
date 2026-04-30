@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VetCare – Cuidado com muito amor! 🐾</title>
+    <meta name="description" content="Hospital Veterinário VetCare. Plantão 24h, consultas, vacinas e cirurgias com estrutura completa no Vale do Caí.">
+    <meta name="keywords" content="veterinário, hospital veterinário, clínica veterinária, plantão 24h, pet shop, cães, gatos, Vale do Caí">
+    <meta property="og:title" content="VetCare – Hospital Veterinário 24h">
+    <meta property="og:description" content="Cuidado com muito amor e carinho. Equipe médica apaixonada e estrutura completa para o seu pet.">
+    <meta property="og:type" content="website">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo-vet.png">
+    <!-- Google Fonts: Nunito (Friendly Headings) and Quicksand (Rounded Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ══ FLOATING WHATSAPP ══ -->
+    <a href="https://wa.me/55" class="float-wa" aria-label="WhatsApp Plantão 24h">
+        <svg class="icon" style="stroke: white; width: 32px; height: 32px;" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+
+    <!-- ══ NAV ══ -->
+    <nav id="mainNav">
+        <a href="#inicio" class="nav-logo">
+            <img src="assets/img/vetcare-logo-navbar.png" alt="VetCare Logo" style="height: 48px; object-fit: contain;">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#servicos">Nossos Cuidados</a></li>
+            <li><a href="#horarios">Horários 24h</a></li>
+            <li><a href="#localizacao">Unidades</a></li>
+            <li><a href="#contato" class="nav-pill">
+                <svg class="icon" style="width: 20px; height: 20px; stroke: white;" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Falar com Vet
+            </a></li>
+        </ul>
+
+        <button class="nav-burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <nav class="nav-drawer" id="drawer" aria-hidden="true" aria-label="Menu mobile">
+        <a href="#servicos">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            Nossos Cuidados
+        </a>
+        <a href="#horarios">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Horários 24h
+        </a>
+        <a href="#localizacao">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Onde Estamos
+        </a>
+        <a href="#contato" class="nav-drawer-cta">Falar com Vet 24H</a>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Plantão 24h Ativo no Vale do Caí
+            </div>
+
+            <h1 class="hero-title">
+                Cuidado com<br>
+                muito <em>Amor</em> e <em>Carinho!</em>
+            </h1>
+
+            <p class="hero-sub">
+                Somos o porto seguro do seu melhor amigo! Equipe médica apaixonada e estrutura hospitalar completa, sempre de portas abertas para receber seu pet com alegria e segurança.
+            </p>
+
+            <div class="hero-actions">
+                <a href="https://wa.me/55" class="btn-primary">
+                    <svg class="icon" style="width: 24px; height: 24px;" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    Plantão Emergência
+                </a>
+                <a href="#servicos" class="btn-secondary">Nossos Cuidados</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-num" data-target="15" data-suffix="+">15+</div>
+                    <div class="stat-label">Vets Amigos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-target="24" data-suffix="h">24h</div>
+                    <div class="stat-label">Portas Abertas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-target="5000" data-suffix="+">5k+</div>
+                    <div class="stat-label">Pets Felizes</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ══ SERVICES ══ -->
+    <section class="services section" id="servicos">
+        <div class="services-header reveal text-center">
+            <div class="section-label">O Que Fazemos de Melhor</div>
+            <h2 class="section-title">Infraestrutura <em>Completa</em> para o Seu Pet</h2>
+            <p class="section-sub">Tudo o que seu companheiro precisa, desde vacinas preventivas até cirurgias complexas, em um ambiente amigável e seguro.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card reveal d1">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </div>
+                <div class="service-name">Emergência 24h</div>
+                <div class="service-desc">Pronto atendimento imediato para qualquer emergência, com suporte avançado à vida.</div>
+            </div>
+            
+            <div class="service-card reveal d2">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <div class="service-name">Clínica Médica</div>
+                <div class="service-desc">Consultas de rotina, check-ups e acompanhamento preventivo com muito carinho.</div>
+            </div>
+            
+            <div class="service-card reveal d3">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></svg>
+                </div>
+                <div class="service-name">Laboratório Rápido</div>
+                <div class="service-desc">Exames de sangue e testes rápidos com resultados em poucos minutos, diretamente na clínica.</div>
+            </div>
+
+            <div class="service-card reveal d1">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <div class="service-name">Oftalmologia</div>
+                <div class="service-desc">Cuidamos da visão do seu pet com aparelhos de alta tecnologia e médicos especialistas.</div>
+            </div>
+
+            <div class="service-card reveal d2">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
+                </div>
+                <div class="service-name">Centro Cirúrgico</div>
+                <div class="service-desc">Ambiente estéril com anestesia inalatória, garantindo máxima segurança nas cirurgias.</div>
+            </div>
+
+            <div class="service-card reveal d3">
+                <div class="service-icon-wrap">
+                    <svg class="icon" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                </div>
+                <div class="service-name">Imagem e RX</div>
+                <div class="service-desc">Raio-X digital e ultrassom de alta resolução, sem precisar sair do hospital.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ HOURS ══ -->
+    <section class="hours-section section" id="horarios">
+        <div class="hours-grid">
+            <div class="hours-card reveal">
+                <h3>Estamos sempre de prontidão!</h3>
+                <p style="margin-bottom: 24px; font-weight: 500; font-size: 16px;">Emergências não marcam hora. Por isso, a nossa equipe de médicos apaixonados está disponível de dia, de noite, sábados e domingos.</p>
+                <div class="hours-rows">
+                    <div class="hour-row">
+                        <span>Segunda a Sexta</span>
+                        <span>24 horas</span>
+                    </div>
+                    <div class="hour-row">
+                        <span>Sábado e Domingo</span>
+                        <span>24 horas</span>
+                    </div>
+                    <div class="hour-row">
+                        <span>Feriados Nacionais</span>
+                        <span class="badge-24">Abertos 24h</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal d2">
+                <div class="section-label">Central de Atendimento</div>
+                <h2 class="section-title">Fale com a Gente</h2>
+                
+                <div class="info-card">
+                    <div class="info-icon-wrap">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div class="info-body">
+                        <strong>Agendamentos Rápidos</strong>
+                        <span>Chame no WhatsApp! Agendamos consultas e vacinas de forma fácil.</span>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="info-icon-wrap">
+                        <svg class="icon" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </div>
+                    <div class="info-body">
+                        <strong>Comunidade VetCare</strong>
+                        <span>Siga nosso Instagram @hospitalvetcare para dicas diárias de saúde pet!</span>
+                    </div>
+                </div>
+
+                <img src="assets/img/clinic_dog.png" alt="Cachorro saudável na clínica" style="width: 100%; height: 220px; object-fit: cover; border-radius: var(--radius-lg); margin-top: 16px; box-shadow: var(--shadow-sm);">
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ LOCATIONS ══ -->
+    <section class="locations-section section" id="localizacao">
+        <div class="reveal text-center">
+            <div class="section-label">Onde Estamos</div>
+            <h2 class="section-title">Venha nos Visitar!</h2>
+            <p class="section-sub">Temos duas unidades super acolhedoras prontas para receber sua família de quatro patas no Vale do Caí.</p>
+        </div>
+
+        <div class="loc-grid">
+            <div class="loc-card reveal d1">
+                <iframe class="loc-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua+Jo%C3%A3o+Pereira+840+S%C3%A3o+Sebasti%C3%A3o+do+Ca%C3%AD+RS&output=embed" title="Hospital São Sebastião do Caí"></iframe>
+                <div class="loc-body">
+                    <div class="loc-city">São Sebastião do Caí (Matriz)</div>
+                    <div class="loc-addr">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Rua João Pereira, 840
+                    </div>
+                    <a href="https://maps.google.com/?q=Rua+João+Pereira+840+São+Sebastião+do+Caí+RS" target="_blank" class="loc-btn">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M9 18l6-6-6-6"/></svg>
+                        Como chegar (GPS)
+                    </a>
+                </div>
+            </div>
+
+            <div class="loc-card reveal d2">
+                <iframe class="loc-map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua+Jo%C3%A3o+Pessoa+1007+Montenegro+RS&output=embed" title="Hospital Montenegro"></iframe>
+                <div class="loc-body">
+                    <div class="loc-city">Montenegro (Unidade 2)</div>
+                    <div class="loc-addr">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Rua João Pessoa, 1007
+                    </div>
+                    <a href="https://maps.google.com/?q=Rua+João+Pessoa+1007+Montenegro+RS" target="_blank" class="loc-btn">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M9 18l6-6-6-6"/></svg>
+                        Como chegar (GPS)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+        <div class="footer-brand">
+            <img src="assets/img/logo-vet.png" alt="VetCare Logo" style="height: 48px; object-fit: contain; filter: brightness(0) invert(1);">
+        </div>
+        <div class="footer-copy">Feito com muito amor para o seu pet.<br>© 2024 Hospital Veterinário VetCare. Todos os direitos reservados.</div>
+        <div class="footer-links">
+            <a href="https://instagram.com/hospitalvetcare" target="_blank" aria-label="Instagram">
+                <svg class="icon" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/55" target="_blank" aria-label="WhatsApp">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
